@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Risco Bom</title>
+<meta name="claude:search" content="Aplicativo em português para aprender a desenhar paisagens a lápis, no papel. São 36 aulas de 15 minutos em seis etapas, com passo a passo desenhado, cronômetro e caderno de fotos para comparar desenhos. Tem seis paisagens em branco para colorir com lápis de cor na tela ou no papel. Cada aula concluída acrescenta um traço a uma paisagem que se completa e ganha cor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aprender a desenhar paisagens, 15 minutos por vez.">
+<!--pwa-->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#f4b3bd">
+<!--/pwa-->
+<link rel="stylesheet" href="estilo.css">
+<script>try{document.documentElement.dataset.luz=localStorage.getItem('riscobom.luz')||'aurora'}catch(e){document.documentElement.dataset.luz='aurora'}</script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#trilha"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 20C10 6 16 4 21 14S32 4 46 17" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>Risco Bom</a>
+  <nav aria-label="Principal"><a href="#trilha">Trilha</a><a href="#caderno">Caderno</a><a href="#colorir">Colorir</a><a href="#materiais">Materiais</a><a href="#ajustes">Ajustes</a></nav>
+</header>
+<main id="tela" tabindex="-1"></main>
+<div id="aviso" role="status" aria-live="polite"></div>
+<dialog id="caixa"></dialog>
+<noscript>O Risco Bom precisa de JavaScript ligado para funcionar.</noscript>
+<script src="desenho.js"></script>
+<script src="paisagem.js"></script>
+<script src="aulas.js"></script>
+<script src="passos.js"></script>
+<script src="colorir.js"></script>
+<script src="pintura.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
